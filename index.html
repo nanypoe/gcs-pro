@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Case Studio Pro — Presentador 3D realista</title>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <main id="viewport">
+    <div id="frame">
+      <canvas id="gl"></canvas>
+      <div id="labels"></div>
+    </div>
+  </main>
+
+  <div id="hud" class="ui">
+    <button id="b-prev" class="round" title="Vista anterior (←)">◀</button>
+    <div class="indicator"><span id="v-count">1 / 1</span><b id="v-label">Portada</b></div>
+    <button id="b-next" class="round" title="Siguiente vista (→)">▶</button>
+    <i class="sep"></i>
+    <button id="b-turn" class="pill" title="Giro continuo (Espacio)">⟳ Giro <kbd>Espacio</kbd></button>
+    <button id="b-seq" class="pill" title="Recorrer todas las vistas (S)">▶ Secuencia <kbd>S</kbd></button>
+    <button id="b-rec" class="pill rec" title="Grabar video (R)">● Grabar <kbd>R</kbd></button>
+    <button id="b-photo" class="pill" title="Captura PNG (P)">📷 <kbd>P</kbd></button>
+    <button id="b-hide" class="pill" title="Ocultar interfaz (H)">Ocultar <kbd>H</kbd></button>
+  </div>
+
+  <aside id="panel" class="ui"></aside>
+  <div id="drop" class="ui">Suelta las imágenes aquí<br><small>Se asignan por nombre: portada, contra, lomo, manual, disco, cartucho…</small></div>
+  <div id="toast"></div>
+
+  <script src="dist/app.js"></script>
+</body>
+</html>
